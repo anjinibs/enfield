@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hover Button Example</title>
+    <style>
+        /* ---------- BASIC STYLES ---------- */
+        body {
+            margin: 0;
+        }
+
+        .A1 {
+            width: 100px;
+            height: 50px;
+        }
+
+        nav {
+            background-color: wheat;
+            padding: 10px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .a2 {
+            display: flex;
+            gap: 30px;
+            align-items: flex-start;
+            translate: 50px;
+        }
+
+        .a3 {
+            display: flex;
+            gap: 20px;
+            translate: -50px;
+        }
+
+        .d1 {
+            display: block;
+            justify-self: center;
+            margin-top: 30px;
+        }
+
+        .d2 {
+            font-size: 450%;
+        }
+
+        span {
+            color: cyan;
+        }
+
+        .span1 {
+            color: blue;
+            font-size: large;
+        }
+
+        .p1 {
+            width: 45%;
+            padding: 10px 10px;
+        }
+
+        .a4 {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .an1 {
+            padding-left: 150px;
+            padding-right: 150px;
+        }
+
+        .a5 {
+            display: flex;
+            gap: 20px;
+            height: 30px;
+        }
+
+        /* ---------- HOVER IMAGE + BUTTON ---------- */
+        .card {
+            position: relative;
+            display: inline-block;
+            width: 380px;
+        }
+
+        .dar1 {
+            width: 100%;
+            display: block;
+            z-index: 1;
+        }
+
+        .ig {
+            display: none;
+            /* hidden by default */
+            position: absolute;
+            top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      padding: 8px 15px;
+      background-color: rgba(0, 0, 0, 0.6);
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      z-index: 2;
+        }
+
+        .card:hover .ig {
+            display: block;
+            /* show on hover */
+        }
+
+        .card:hover .dar1 {
+            opacity: 0.9;
+            /* optional dim effect */
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <div class="a2">
+            <img class="A1" src="https://tse4.mm.bing.net/th/id/OIP.gN8IBkMc5znjBDROyrtsZgHaEK?pid=Api&P=0&h=180"
+                alt="RE">
+            <p>PRODUCT</p>
+            <p>Marketplace</p>
+            <p>Learn</p>
+            <p>Resource</p>
+        </div>
+        <div class="a3">
+            <p><button class="btn">Search</button></p>
+            <p><button class="btn1">Sign In</button></p>
+            <p><button class="btn2">Join Free</button></p>
+        </div>
+    </nav>
+
+    <div class="an1">
+        <button class="d1">MADE LIKE GUN</button>
+        <p>
+            <center class="d2">
+                Discover Copy websites <br>
+                built by the <span>Webflow</span> community
+            </center>
+        </p>
+        <p>
+            <center>
+                Browse, clone, and customize thousands of websites #MadeinWebflow.
+                <a href="https://webflow.com/made-in-webflow/copy">
+                    <span class="span1">Looking for templates?</span>
+                </a>
+            </center>
+        </p>
+
+        <center><input type="text" class="p1" placeholder="Search"></center>
+
+        <div class="a4">
+            <p><button>Search</button></p>
+            <p><button>Sign In</button></p>
+            <p><button>Join Free</button></p>
+            <p><button>Search</button></p>
+            <p><button>Sign In</button></p>
+            <p><button>Join Free</button></p>
+        </div>
+
+        <div style="display: flex; align-items: center; justify-content: center; margin-bottom: 50px;">
+            <div class="a5">
+                <select>
+                    <option value="">Sort by</option>
+                    <option value="">Most Recent</option>
+                    <option value="">Most Liked</option>
+                    <option value="">Most Viewed</option>
+                </select>
+                <button>hello</button>
+            </div>
+
+            <button
+                style="margin-left: auto; align-items: center; height: 30px; border-radius: 5%; background-color: rgb(0, 85, 255);">
+                <a style="color: beige;"
+                    href="https://www.youtube.com/results?search_query=backend+web+development+next+js">
+                    show youtube
+                </a>
+            </button>
+        </div>
+
+        <!-- IMAGE + BUTTON HOVER SECTION -->
+        <div style="display: flex; justify-content: space-between; margin-bottom: 30px;">
+            <div class="card">
+                <img class="dar1" src="https://tse1.mm.bing.net/th/id/OIP.ILl8k7B_mbkJR4IAcZ2KoQHaE6?pid=Api&P=0&h=180"
+                    alt="classic">
+                <button class="ig">Tap</button>
+                <p>classic modified</p>
+            </div>
+            <div class="card">
+                <img class="dar1" src="https://tse1.mm.bing.net/th/id/OIP.ILl8k7B_mbkJR4IAcZ2KoQHaE6?pid=Api&P=0&h=180"
+                    alt="classic">
+                <button class="ig">Tap</button>
+                <p>classic modified</p>
+            </div>
+            <div class="card">
+                <img class="dar1" src="https://tse1.mm.bing.net/th/id/OIP.ILl8k7B_mbkJR4IAcZ2KoQHaE6?pid=Api&P=0&h=180"
+                    alt="classic">
+                <button class="ig">Tap</button>
+                <p>classic modified</p>
+            </div>
+        </div><div style="display: flex; justify-content: space-between; margin-bottom: 30px;">
+            <div class="card">
+                <img class="dar1" src="https://tse1.mm.bing.net/th/id/OIP.ILl8k7B_mbkJR4IAcZ2KoQHaE6?pid=Api&P=0&h=180"
+                    alt="classic">
+                <button class="ig">Tap</button>
+                <p>classic modified</p>
+            </div>
+            <div class="card">
+                <img class="dar1" src="https://tse1.mm.bing.net/th/id/OIP.ILl8k7B_mbkJR4IAcZ2KoQHaE6?pid=Api&P=0&h=180"
+                    alt="classic">
+                <button class="ig">Tap</button>
+                <p>classic modified</p>
+            </div>
+            <div class="card">
+                <img class="dar1" src="https://tse1.mm.bing.net/th/id/OIP.ILl8k7B_mbkJR4IAcZ2KoQHaE6?pid=Api&P=0&h=180"
+                    alt="classic">
+                <button class="ig">Tap</button>
+                <p>classic modified</p>
+            </div>
+        </div><div style="display: flex; justify-content: space-between; margin-bottom: 30px;">
+            <div class="card">
+                <img class="dar1" src="https://tse1.mm.bing.net/th/id/OIP.ILl8k7B_mbkJR4IAcZ2KoQHaE6?pid=Api&P=0&h=180"
+                    alt="classic">
+                <button class="ig">Tap</button>
+                <p>classic modified</p>
+            </div>
+            <div class="card">
+                <img class="dar1" src="https://tse1.mm.bing.net/th/id/OIP.ILl8k7B_mbkJR4IAcZ2KoQHaE6?pid=Api&P=0&h=180"
+                    alt="classic">
+                <button class="ig">Tap</button>
+                <p>classic modified</p>
+            </div>
+            <div class="card">
+                <img class="dar1" src="https://tse1.mm.bing.net/th/id/OIP.ILl8k7B_mbkJR4IAcZ2KoQHaE6?pid=Api&P=0&h=180"
+                    alt="classic">
+                <button class="ig">Tap</button>
+                <p>classic modified</p>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
